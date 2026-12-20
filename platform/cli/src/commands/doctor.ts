@@ -364,7 +364,7 @@ const checkMcpClientConfig = async (
           'mcp' in parsed && parsed.mcp !== null && typeof parsed.mcp === 'object' && 'opentabs' in parsed.mcp;
 
         if (hasMcpServersOpentabs || hasMcpOpentabs) {
-          return pass('MCP client config', `${client.name} (${client.path})`);
+          return pass('MCP client config', `found "opentabs" entry in ${client.name} (${client.path})`);
         }
       }
     } catch {
